@@ -106,6 +106,8 @@ bool IsSuspect() {
 - --
 
 
+# 🚀 Requis : Droits administrateur
+
 ## Interface Utilisateur
 
 ### Colonnes du ListView
@@ -130,8 +132,6 @@ bool IsSuspect() {
 
 - --
 
-
-# 🚀 Requis : Droits administrateur
 
 ## Compilation
 
@@ -602,6 +602,14 @@ Outil 13/15 - SMBSessionForensics v1.0
 **Dernière Mise à Jour**: 2025-10-20
 **Compatibilité**: Windows 7+ (NetSessionEnum disponible depuis NT)
 
+
+- --
+
+<div align="center">
+
+**⭐ Si ce projet vous plaît, n'oubliez pas de lui donner une étoile ! ⭐**
+
+</div>
 
 - --
 
