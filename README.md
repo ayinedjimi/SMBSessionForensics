@@ -131,6 +131,8 @@ bool IsSuspect() {
 - --
 
 
+# 🚀 Requis : Droits administrateur
+
 ## Compilation
 
 ### Prérequis
@@ -150,8 +152,6 @@ cl.exe /EHsc /W4 /O2 /DUNICODE SMBSessionForensics.cpp /link netapi32.lib comctl
 
 - --
 
-
-# 🚀 Requis : Droits administrateur
 
 ## 🚀 Utilisation
 
@@ -602,6 +602,14 @@ Outil 13/15 - SMBSessionForensics v1.0
 **Dernière Mise à Jour**: 2025-10-20
 **Compatibilité**: Windows 7+ (NetSessionEnum disponible depuis NT)
 
+
+- --
+
+<div align="center">
+
+**⭐ Si ce projet vous plaît, n'oubliez pas de lui donner une étoile ! ⭐**
+
+</div>
 
 ---
 
