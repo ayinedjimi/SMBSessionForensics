@@ -1,6 +1,8 @@
 # 🚀 SMBSessionForensics
 
 
+# 🚀 Requis : Droits administrateur
+
 ## Vue d'Ensemble
 
 **SMBSessionForensics** est un outil forensics avancé pour l'analyse des **sessions SMB actives**, la détection de **lateral movement** et l'identification d'activités suspectes via les partages réseau Windows. L'outil parse les sessions, fichiers ouverts et named pipes pour détecter des techniques d'attaque comme **PsExec**, **admin shares** et exfiltration de données.
@@ -18,8 +20,6 @@
 
 - --
 
-
-# 🚀 Requis : Droits administrateur
 
 ## ✨ Fonctionnalités
 
@@ -602,6 +602,14 @@ Outil 13/15 - SMBSessionForensics v1.0
 **Dernière Mise à Jour**: 2025-10-20
 **Compatibilité**: Windows 7+ (NetSessionEnum disponible depuis NT)
 
+
+- --
+
+<div align="center">
+
+**⭐ Si ce projet vous plaît, n'oubliez pas de lui donner une étoile ! ⭐**
+
+</div>
 
 - --
 
